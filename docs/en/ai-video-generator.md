@@ -40,9 +40,9 @@ swaying in zero gravity, soft camera push-in*
 | Grok Imagine Video 1.5 | Text, first frame, up to 7 reference images | 4–15 s | 720p |
 | MomentFlow v5.2 | Text, first and last frames, reference images and videos | 4–30 s | 1080p |
 | MomentFlow v5 Fast | Text, frames and references, faster generation | 5–15 s | 720p |
-| WildClips v4.4 | First, last or both frames, up to 4 reference images | 5–15 s | 1080p |
-| WildClips v4.3 | First, last or both frames | 5–15 s | 1080p |
-| WildClips v4.1 | First, last or both frames | 5–15 s | 1080p |
+| WildClips v4.4 | First, last or both frames, up to 4 reference images | 5–15 s | 720p |
+| WildClips v4.3 | First, last or both frames | 5–15 s | 720p |
+| WildClips v4.1 | First, last or both frames | 5–15 s | 720p |
 
 Every model above generates audio and supports 16:9 and 9:16. They require paid balance. The catalog changes over time; the
 [video generator form](https://problembo.com/services/ai-video-generator?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-en-video-models)

@@ -23,7 +23,7 @@ the free daily bonus balance.
 | WaifuStudio v2.6 | Detailed anime characters and stylized scenes | Styles, reference, negative prompt, up to 12 variants | Yes |
 | Anime XL v9 | Detailed characters and expressive anime art | Reference, negative prompt, up to 12 variants | Yes |
 | Animake v1.1 | Fast character, illustration and scene drafts | Styles, up to 8 variants | Yes |
-| Velvet Render v5 Anime | Detailed anime-style illustrations | Negative prompt, up to 4 variants | Yes |
+| Velvet Render v5.1 Anime | Detailed anime-style illustrations | Negative prompt, up to 4 variants | Yes |
 | Rev Animated v2.7 | Anime, stylized and more realistic illustrations | Reference, negative prompt, up to 12 variants | Yes |
 | Manga Master v4 | Manga, anime art and furry-style images | Negative prompt, up to 4 variants | Paid only |
 

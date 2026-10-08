@@ -61,7 +61,7 @@ to $0.60 you get roughly 12–15 edits a day with ImageGPT v2 or v3.5.
 | Model | Highlights | Source images | Outputs per run | Resolution | Daily bonus |
 | --- | --- | --- | --- | --- | --- |
 | Nano Banana 2 | Many references, output up to 4K | up to 8 | 1 | 1K, 2K, 4K | Paid only |
-| ImageGPT v3.5 | Up to 4 variants, keeps the first photo's shape | up to 8 | up to 4 | 1K, 2K | Yes |
+| ImageGPT v3.5 | Up to 2 variants, keeps the first photo's shape | up to 7 | up to 2 | 1K, 2K | Yes |
 | ImageGPT v3 | Up to 4 variants, aspect ratio | up to 5 | up to 4 | 1K, 2K | Paid only |
 | OpenAI Image 2.5 | Many references, two quality levels | up to 8 | 1 | 1K | Paid only |
 | Grok Imagine | Aspect ratio control | up to 5 | 1 | 1K, 2K | Paid only |
