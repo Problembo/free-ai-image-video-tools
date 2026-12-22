@@ -34,9 +34,8 @@ Creative дорисовывает детали и может менять лиц
 | Hyper Upscale v5 Creative | Дорисовка деталей для повреждённых и ИИ-изображений | 1×, 2×, 4×, 6× | Только оплаченный баланс |
 | Hyper Upscale v4 | Универсальное восстановление и увеличение | Автоматически | Да |
 | Hyper Upscale v3.5 | Изображения низкого разрешения, настраиваемая креативность | Автоматически | Только оплаченный баланс |
-| Pic Refiner | Портреты, шумоподавление, доработка фото | Автоматически | Да |
 | Pic Refiner v2.1 | Увеличение изображения | 1×, 2×, 3×, 4× | Да |
-| Pic Refiner v3 | Автоматический анализ и сбалансированное улучшение | Автоматически | Только оплаченный баланс |
+| Pic Refiner v3.1 | Автоматический анализ и сбалансированное улучшение | Автоматически | Да |
 | Simple | Универсальное увеличение и артефакты сжатия | Автоматически | Да |
 
 ## Как улучшить фото
@@ -58,7 +57,7 @@ Creative дорисовывает детали и может менять лиц
 ## Бесплатно и без подписки
 
 Подписки нет, цена каждого запуска видна до старта. Бонусный баланс можно восстанавливать до
-**$0.60 раз в сутки UTC**, он работает с Pic Refiner, Pic Refiner v2.1, Hyper Upscale v4 и Simple.
+**$0.60 раз в сутки UTC**, он работает с Pic Refiner v2.1 и v3.1, Hyper Upscale v4 и Simple.
 
 - [Улучшить качество фото](https://problembo.com/ru/services/image-ai-upscale?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-ru-upscale-cta)
 - [Цены и условия бонуса](https://problembo.com/ru/price?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-ru-upscale-price)

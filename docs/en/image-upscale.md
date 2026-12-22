@@ -34,9 +34,8 @@ Creative generates new detail. It can change faces and objects rather than simpl
 | Hyper Upscale v5 Creative | Generating detail for damaged or AI-made images | 1×, 2×, 4×, 6× | Paid only |
 | Hyper Upscale v4 | General restoration and upscaling | Automatic | Yes |
 | Hyper Upscale v3.5 | Low-resolution images, adjustable creativity | Automatic | Paid only |
-| Pic Refiner | Portraits, noise reduction, photo refinement | Automatic | Yes |
 | Pic Refiner v2.1 | Enlarging an image | 1×, 2×, 3×, 4× | Yes |
-| Pic Refiner v3 | Automatic analysis and balanced enhancement | Automatic | Paid only |
+| Pic Refiner v3.1 | Automatic analysis and balanced enhancement | Automatic | Yes |
 | Simple | General upscaling and compression artifacts | Automatic | Yes |
 
 ## How to upscale an image
@@ -57,7 +56,7 @@ against the original, and try one representative image before a batch.
 ## Free use and prices
 
 No subscription; each run is priced before launch. The bonus balance can be restored up to
-**$0.60 once per UTC day** and works with Pic Refiner, Pic Refiner v2.1, Hyper Upscale v4 and Simple.
+**$0.60 once per UTC day** and works with Pic Refiner v2.1 and v3.1, Hyper Upscale v4 and Simple.
 
 - [Open the AI image upscaler](https://problembo.com/services/image-ai-upscale?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-en-upscale-cta)
 - [Pricing and bonus terms](https://problembo.com/price?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-en-upscale-price)
