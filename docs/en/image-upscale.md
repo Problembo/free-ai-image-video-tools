@@ -4,7 +4,7 @@
 
 The [Problembo AI image upscaler](https://problembo.com/services/image-ai-upscale?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-en-upscale-intro)
 increases resolution and reduces noise, blur and JPEG artifacts. It works for portraits, product
-photos, scans, compressed pictures and AI-generated images. Four of the eight models accept the free
+photos, scans, compressed pictures and AI-generated images. Four of the seven models accept the free
 daily bonus.
 
 ## Before and after
@@ -22,10 +22,6 @@ the original is resized with a standard Lanczos filter, the result is the AI out
 
 Creative generates new detail. It can change faces and objects rather than simply sharpen them.
 
-### Pic Refiner v2.1 — works with the daily bonus
-
-![AI upscale before and after: 320 px beach portrait enlarged 4x with Pic Refiner v2.1](../../assets/image-upscale/image-upscale-pic-refiner-v2.webp)
-
 ## Models
 
 | Model | Best for | Scale | Daily bonus |
@@ -34,7 +30,7 @@ Creative generates new detail. It can change faces and objects rather than simpl
 | Hyper Upscale v5 Creative | Generating detail for damaged or AI-made images | 1×, 2×, 4×, 6× | Paid only |
 | Hyper Upscale v4 | General restoration and upscaling | Automatic | Yes |
 | Hyper Upscale v3.5 | Low-resolution images, adjustable creativity | Automatic | Paid only |
-| Pic Refiner v2.1 | Enlarging an image | 1×, 2×, 3×, 4× | Yes |
+| Hyper Upscale v4.1 Fast | Fast upscaling of people, products and compressed images | 2×, 4× | Yes |
 | Pic Refiner v3.1 | Automatic analysis and balanced enhancement | Automatic | Yes |
 | Simple | General upscaling and compression artifacts | Automatic | Yes |
 
@@ -56,7 +52,7 @@ against the original, and try one representative image before a batch.
 ## Free use and prices
 
 No subscription; each run is priced before launch. The bonus balance can be restored up to
-**$0.60 once per UTC day** and works with Pic Refiner v2.1 and v3.1, Hyper Upscale v4 and Simple.
+**$0.60 once per UTC day** and works with Pic Refiner v3.1, Hyper Upscale v4, v4.1 Fast and Simple.
 
 - [Open the AI image upscaler](https://problembo.com/services/image-ai-upscale?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-en-upscale-cta)
 - [Pricing and bonus terms](https://problembo.com/price?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-en-upscale-price)

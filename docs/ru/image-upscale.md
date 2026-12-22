@@ -4,7 +4,7 @@
 
 [Улучшение качества фото в Problembo](https://problembo.com/ru/services/image-ai-upscale?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-ru-upscale-intro)
 увеличивает разрешение и убирает шум, размытие и JPEG-артефакты. Подходит для портретов, фото
-товаров, сканов, сжатых картинок и изображений, созданных нейросетями. Четыре из восьми моделей
+товаров, сканов, сжатых картинок и изображений, созданных нейросетями. Четыре из семи моделей
 работают с бесплатным ежедневным бонусом.
 
 ## До и после
@@ -22,10 +22,6 @@
 
 Creative дорисовывает детали и может менять лица и предметы, а не только повышать резкость.
 
-### Pic Refiner v2.1 — работает с ежедневным бонусом
-
-![Улучшение качества фото до и после: портрет на пляже 320 px увеличен в 4 раза моделью Pic Refiner v2.1](../../assets/image-upscale/image-upscale-pic-refiner-v2.webp)
-
 ## Модели
 
 | Модель | Для чего | Увеличение | Ежедневный бонус |
@@ -34,7 +30,7 @@ Creative дорисовывает детали и может менять лиц
 | Hyper Upscale v5 Creative | Дорисовка деталей для повреждённых и ИИ-изображений | 1×, 2×, 4×, 6× | Только оплаченный баланс |
 | Hyper Upscale v4 | Универсальное восстановление и увеличение | Автоматически | Да |
 | Hyper Upscale v3.5 | Изображения низкого разрешения, настраиваемая креативность | Автоматически | Только оплаченный баланс |
-| Pic Refiner v2.1 | Увеличение изображения | 1×, 2×, 3×, 4× | Да |
+| Hyper Upscale v4.1 Fast | Быстрое увеличение фото людей, товаров и сжатых картинок | 2×, 4× | Да |
 | Pic Refiner v3.1 | Автоматический анализ и сбалансированное улучшение | Автоматически | Да |
 | Simple | Универсальное увеличение и артефакты сжатия | Автоматически | Да |
 
@@ -57,7 +53,7 @@ Creative дорисовывает детали и может менять лиц
 ## Бесплатно и без подписки
 
 Подписки нет, цена каждого запуска видна до старта. Бонусный баланс можно восстанавливать до
-**$0.60 раз в сутки UTC**, он работает с Pic Refiner v2.1 и v3.1, Hyper Upscale v4 и Simple.
+**$0.60 раз в сутки UTC**, он работает с Pic Refiner v3.1, Hyper Upscale v4, v4.1 Fast и Simple.
 
 - [Улучшить качество фото](https://problembo.com/ru/services/image-ai-upscale?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-ru-upscale-cta)
 - [Цены и условия бонуса](https://problembo.com/ru/price?utm_source=github&utm_medium=referral&utm_campaign=free-ai-image-video-tools&utm_content=docs-ru-upscale-price)
