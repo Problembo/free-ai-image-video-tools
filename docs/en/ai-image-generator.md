@@ -37,7 +37,7 @@ harbor, shallow depth of field, editorial photography, 85mm*
 | Grok Imagine 2 | Photorealistic images and text in images | 1K or 2K, 1 image | Paid only |
 | ImageGPT v3 | Photorealistic text-to-image generation | 1K or 2K, up to 12 variants | Paid only |
 | Velvet Render v5.1 | Photographs and detailed realistic images | Negative prompt, up to 4 variants | Yes |
-| Studio Vision v3.6 | Detailed people and photorealistic scenes | Up to 8 variants | Yes |
+| Studio Vision v4.0 | Detailed people and photorealistic scenes | Up to 4 variants | Yes |
 | PhotoStab v3 Ultra | Detailed images and custom trained models | Up to 3 variants | Yes |
 | Dream Weaver v3 | Realistic images and detailed 3D scenes | 1 image | Yes |
 

@@ -24,7 +24,6 @@ the free daily bonus balance.
 | Anime XL v9 | Detailed characters and expressive anime art | Reference, negative prompt, up to 12 variants | Yes |
 | Animake v1.1 | Fast character, illustration and scene drafts | Styles, up to 8 variants | Yes |
 | Velvet Render v5.1 Anime | Detailed anime-style illustrations | Negative prompt, up to 4 variants | Yes |
-| Rev Animated v2.7 | Anime, stylized and more realistic illustrations | Reference, negative prompt, up to 12 variants | Yes |
 | Manga Master v4 | Manga, anime art and furry-style images | Negative prompt, up to 4 variants | Paid only |
 
 Some models require age confirmation before the first run. The
@@ -56,7 +55,7 @@ A short negative prompt is usually enough: `text, watermark, logo, extra fingers
 
 ## Photo to anime and consistent characters
 
-WaifuStudio v2.6, Anime XL v9 and Rev Animated v2.7 accept a reference image. Upload a photo or a
+WaifuStudio v2.6 and Anime XL v9 accept a reference image. Upload a photo or a
 character sheet and say what it controls: face, outfit, pose or palette. The result is a new
 generated image, not an exact conversion. For a series, repeat the same hair, eyes, clothing and
 colors in every prompt.
